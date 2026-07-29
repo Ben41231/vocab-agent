@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Vocab</title>
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <h1>📚 Vocab</h1>
+    <div class="streak-pill" id="streakPill">🔥 0</div>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab-btn active" data-tab="dashboard">Dashboard</button>
+    <button class="tab-btn" data-tab="words">Words</button>
+    <button class="tab-btn" data-tab="quiz">Quiz</button>
+    <button class="tab-btn" data-tab="games">Games</button>
+  </nav>
+
+  <section id="panel-dashboard" class="panel active">
+    <div class="stat-row">
+      <div class="stat-tile">
+        <div class="value" id="statToday">0</div>
+        <div class="label">Words today</div>
+      </div>
+      <div class="stat-tile">
+        <div class="value" id="statStreak">0</div>
+        <div class="label">Day streak</div>
+      </div>
+      <div class="stat-tile">
+        <div class="value" id="statTotal">0</div>
+        <div class="label">Total words</div>
+      </div>
+    </div>
+    <div class="card">
+      <div style="display:flex; justify-content:space-between; font-size:13px; color:var(--text-secondary);">
+        <span>Today's goal</span>
+        <span id="goalText">0 / 10</span>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="goalFill" style="width:0%"></div></div>
+    </div>
+    <div class="section-title">Last 90 days</div>
+    <div class="card"><div class="heatmap" id="heatmap"></div></div>
+  </section>
+
+  <section id="panel-words" class="panel">
+    <div class="search-row"><input type="text" id="searchInput" placeholder="Search your words…" /></div>
+    <div class="word-list" id="wordList"></div>
+  </section>
+
+  <section id="panel-quiz" class="panel">
+    <div class="card" id="quizCard">
+      <div class="empty-state">Loading quiz…</div>
+    </div>
+  </section>
+
+  <section id="panel-games" class="panel">
+    <div class="game-tabs">
+      <button class="game-tab-btn active" data-game="flashcards">Flashcards</button>
+      <button class="game-tab-btn" data-game="wordle">Wordle</button>
+      <button class="game-tab-btn" data-game="connections">Connections</button>
+    </div>
+    <div id="game-flashcards" class="game-panel active"></div>
+    <div id="game-wordle" class="game-panel"></div>
+    <div id="game-connections" class="game-panel"></div>
+  </section>
+
+  <footer class="hotkey-hint">Highlight a word anywhere and press your vocab hotkey to add it here.</footer>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>

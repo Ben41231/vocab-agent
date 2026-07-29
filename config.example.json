@@ -1,0 +1,13 @@
+{
+  "port": 8877,
+  "host": "127.0.0.1",
+  "daily_word_goal": 10,
+  "daily_sentence_goal": 5,
+  "reminder_time": "20:00",
+  "hotkey": {
+    "keycode": 9,
+    "comment": "9 = 'v' key. Modifiers are fixed to Cmd+Ctrl+Option in menubar/app.py to avoid clashing with normal app shortcuts.",
+    "modifiers": ["cmd", "ctrl", "alt"]
+  },
+  "mymemory_email": ""
+}
